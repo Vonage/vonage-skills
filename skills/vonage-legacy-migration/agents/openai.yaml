@@ -1,0 +1,16 @@
+interface:
+  display_name: "Legacy & Migration Map"
+  short_description: "Nexmo → Vonage, OpenTok → Video, SMS API → Messages, Verify v1 → v2, Number Insight → Identity Insights: every legacy name, package, and API mapped to its current equivalent."
+  brand_color: "#871FFF"
+  default_prompt: "My codebase uses the nexmo package and OpenTok — map everything to the current Vonage equivalents."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

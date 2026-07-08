@@ -1,0 +1,16 @@
+interface:
+  display_name: "SDKs & Tools"
+  short_description: "The Vonage ecosystem map: server and client SDKs with current package names, the two Vonage MCP servers, OpenAPI specs, hosts, VCR, and AI Studio."
+  brand_color: "#871FFF"
+  default_prompt: "Which Vonage SDK and tools should I use, and how do I add the Vonage MCP servers to my agent?"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

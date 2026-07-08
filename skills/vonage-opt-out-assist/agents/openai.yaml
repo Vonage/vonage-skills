@@ -1,0 +1,16 @@
+interface:
+  display_name: "Opt-Out Assist"
+  short_description: "Let Vonage manage mandatory US/Canada SMS opt-out compliance — STOP/HELP/START keywords, auto-replies, and the block list for 10DLC and short codes. Must be enabled by an account manager/support; US+Canada only."
+  brand_color: "#871FFF"
+  default_prompt: "I send 10DLC SMS in the US — how do I have Vonage handle STOP/HELP keywords and the opt-out block list for me?"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

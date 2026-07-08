@@ -1,0 +1,16 @@
+interface:
+  display_name: "CLI Reference"
+  short_description: "The Vonage CLI (@vonage/cli v3): credentials, applications, numbers, and JWT minting — provision Vonage resources from the terminal."
+  brand_color: "#871FFF"
+  default_prompt: "Use the Vonage CLI to create an application, buy a number, and link them."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

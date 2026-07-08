@@ -1,0 +1,16 @@
+interface:
+  display_name: "Voice Calls"
+  short_description: "Make, receive, and control calls with the Vonage Voice API: outbound calls, inbound handling, live-call control, recording, machine detection, and regions."
+  brand_color: "#871FFF"
+  default_prompt: "Make an outbound call with Vonage that speaks a message and records the response."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

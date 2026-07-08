@@ -1,0 +1,16 @@
+interface:
+  display_name: "Error Handling & Reliability"
+  short_description: "Vonage error formats (problem+json vs legacy), per-API rate limits, retryable-vs-terminal codes, backoff strategy, and production monitoring."
+  brand_color: "#871FFF"
+  default_prompt: "Design retry and error handling for my Vonage integration."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

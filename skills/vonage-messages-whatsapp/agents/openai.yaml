@@ -1,0 +1,16 @@
+interface:
+  display_name: "WhatsApp Messaging"
+  short_description: "WhatsApp via the Vonage Messages API: WABA onboarding, the 24-hour window, templates, interactive messages, read receipts, and the free sandbox."
+  brand_color: "#871FFF"
+  default_prompt: "Send a WhatsApp template message with Vonage and handle the 24-hour window correctly."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

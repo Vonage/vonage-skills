@@ -1,0 +1,16 @@
+interface:
+  display_name: "Audit API (Beta)"
+  short_description: "Query a trail of Vonage account changes — app/number/user/secret/autoreload events — who did what and when. Basic auth, curl/REST. This API is in Beta."
+  brand_color: "#871FFF"
+  default_prompt: "Show me the Vonage account changes from the last week — which applications and numbers were modified, and by whom."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

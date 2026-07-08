@@ -1,0 +1,16 @@
+interface:
+  display_name: "Send Message"
+  short_description: "Send SMS, MMS, RCS, WhatsApp, Messenger, Viber, and Email messages with the Vonage Messages API — text, media, templates, and native multi-channel failover."
+  brand_color: "#871FFF"
+  default_prompt: "How do I send an SMS and a WhatsApp message with the Vonage Messages API?"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

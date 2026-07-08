@@ -1,0 +1,16 @@
+interface:
+  display_name: "Messaging Channel Advisor"
+  short_description: "Pick the right Vonage messaging channel — SMS, MMS, RCS, WhatsApp, Viber, Messenger, Email — by content, geography, use case, and onboarding effort."
+  brand_color: "#871FFF"
+  default_prompt: "Which Vonage messaging channel should I use for order notifications in Brazil and the US?"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

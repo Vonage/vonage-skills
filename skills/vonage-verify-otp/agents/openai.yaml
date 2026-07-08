@@ -1,0 +1,16 @@
+interface:
+  display_name: "Verify (OTP)"
+  short_description: "Vonage Verify v2: OTP and silent (SIM-based) verification with multi-channel fallback workflows, code checking, templates, and fraud protection."
+  brand_color: "#871FFF"
+  default_prompt: "Add phone verification to my signup flow with Vonage Verify, falling back from WhatsApp to SMS."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

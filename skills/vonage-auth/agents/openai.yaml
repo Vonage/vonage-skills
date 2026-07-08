@@ -1,0 +1,16 @@
+interface:
+  display_name: "Authentication"
+  short_description: "The Vonage auth matrix: API key + secret vs Application private-key JWTs, which API takes which, minting and scoping JWTs, and secret rotation."
+  brand_color: "#871FFF"
+  default_prompt: "Which credentials do I need for each Vonage API, and how do I generate a JWT?"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

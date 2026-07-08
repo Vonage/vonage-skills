@@ -1,0 +1,16 @@
+interface:
+  display_name: "Numbers"
+  short_description: "Search, buy, configure, and link Vonage virtual numbers — plus subaccount targeting, regulatory-country handling, and US 10DLC/toll-free registration pointers."
+  brand_color: "#871FFF"
+  default_prompt: "Buy a UK number with SMS and voice and link it to my Vonage application."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

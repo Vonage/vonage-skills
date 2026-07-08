@@ -1,0 +1,16 @@
+interface:
+  display_name: "Voice WebSockets (AI Agents)"
+  short_description: "Stream live call audio to your server over WebSockets — the Vonage primitive for AI voice agents: PCM protocol, barge-in, DTMF events, and audio routing."
+  brand_color: "#871FFF"
+  default_prompt: "Connect an inbound Vonage call to my AI voice agent over a WebSocket."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

@@ -1,0 +1,38 @@
+{
+  "name": "vonage-developer-kit",
+  "version": "0.1.0",
+  "description": "Complete set of Vonage skills for AI coding agents. Covers Setup, Planner, Product, and Guardrail skills across Messages (SMS, WhatsApp, RCS, Email), Voice, SIP, Video, Verify, Identity Insights, Numbers, and Reports, plus tooling APIs (Applications, Audit, Fraud Defender, Opt-Out Assist), sandbox/mock testing (Prism, Messages Sandbox, Network Registry Playground) — and the Vonage documentation MCP server.",
+  "author": {
+    "name": "Vonage",
+    "url": "https://developer.vonage.com"
+  },
+  "homepage": "https://developer.vonage.com",
+  "repository": "https://github.com/Vonage/vonage-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "vonage",
+    "nexmo",
+    "sms",
+    "messages",
+    "whatsapp",
+    "rcs",
+    "voice",
+    "video",
+    "verify",
+    "otp",
+    "silent-auth",
+    "identity-insights",
+    "sim-swap",
+    "numbers",
+    "reports",
+    "webhooks",
+    "ai-voice-agent",
+    "api"
+  ],
+  "mcpServers": {
+    "vonage-documentation": {
+      "type": "http",
+      "url": "https://documentation-mcp.vonage.dev/mcp"
+    }
+  }
+}

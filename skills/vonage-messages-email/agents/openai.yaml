@@ -1,0 +1,16 @@
+interface:
+  display_name: "Email (Messages)"
+  short_description: "Send transactional email via the Vonage Messages API email channel (Open Beta): verify a sending domain (DKIM/SPF/DMARC), send text/HTML/multipart messages, handle delivery/open webhooks. Account-manager onboarding."
+  brand_color: "#871FFF"
+  default_prompt: "Send a transactional HTML email through Vonage from my verified domain and handle the delivery status webhook."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

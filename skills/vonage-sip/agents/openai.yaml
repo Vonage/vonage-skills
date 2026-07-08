@@ -1,0 +1,16 @@
+interface:
+  display_name: "Programmable SIP"
+  short_description: "Connect Vonage Voice API calls to/from SIP — inbound SIP domains to your answer_url, outbound NCCO connect to a sip endpoint, the one-click SIP Dashboard trunk, ACL/Digest auth, TLS/SRTP. Self-service."
+  brand_color: "#871FFF"
+  default_prompt: "Set up a Vonage SIP domain so my PBX can send inbound calls into my Voice application, and connect outbound calls to a SIP URI over TLS."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

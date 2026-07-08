@@ -1,0 +1,33 @@
+{
+  "name": "vonage",
+  "owner": {
+    "name": "Vonage"
+  },
+  "description": "Vonage Developer Kit — Skills + MCP for building with Vonage APIs: messaging, voice, video, verification, and number intelligence.",
+  "plugins": [
+    {
+      "name": "vonage-developer-kit",
+      "source": "./",
+      "description": "Complete set of Vonage skills for Claude Code. Covers Setup, Planner, Product, and Guardrail skills across Messages (SMS, WhatsApp, RCS), Voice (including AI voice agents), Video, Verify, Identity Insights, Numbers, and Reports.",
+      "version": "0.1.0",
+      "keywords": [
+        "vonage",
+        "nexmo",
+        "sms",
+        "messages",
+        "whatsapp",
+        "rcs",
+        "voice",
+        "video",
+        "verify",
+        "otp",
+        "silent-auth",
+        "identity-insights",
+        "sim-swap",
+        "numbers",
+        "reports",
+        "ai-voice-agent"
+      ]
+    }
+  ]
+}

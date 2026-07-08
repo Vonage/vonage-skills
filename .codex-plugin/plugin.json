@@ -1,0 +1,46 @@
+{
+  "name": "vonage-developer-kit",
+  "version": "0.1.0",
+  "description": "Vonage Skills provide procedural knowledge for AI coding agents — which Vonage APIs to use, in what order, and what to avoid. Covers Messages (SMS, WhatsApp, RCS), Voice, Video, Verify, Identity Insights, Numbers, and Reports.",
+  "author": {
+    "name": "Vonage",
+    "url": "https://www.vonage.com"
+  },
+  "homepage": "https://developer.vonage.com",
+  "repository": "https://github.com/Vonage/vonage-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "vonage",
+    "nexmo",
+    "sms",
+    "messages",
+    "whatsapp",
+    "rcs",
+    "voice",
+    "video",
+    "verify",
+    "otp",
+    "identity-insights",
+    "numbers",
+    "reports",
+    "ai-voice-agent",
+    "api"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Vonage Developer Kit",
+    "shortDescription": "Vonage Skills for building, debugging, and shipping on Vonage APIs",
+    "longDescription": "Procedural knowledge that guides AI coding agents to the right Vonage APIs for any use case. Covers channel selection, authentication (API key vs Application JWT), webhook validation, compliance requirements, legacy traps (Nexmo, OpenTok, old SMS API), and production patterns across Messages, Voice, Video, Verify, Identity Insights, Numbers, and Reports. Skills follow a progressive disclosure architecture — your agent sees lightweight metadata at startup and loads full guidance only when a task matches.",
+    "developerName": "Vonage",
+    "category": "APIs",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://www.vonage.com",
+    "defaultPrompt": [
+      "Send a WhatsApp message with SMS failover using Vonage",
+      "Which Vonage API should I use to verify users at signup?",
+      "Build an AI voice agent on a Vonage phone number",
+      "Check a number for SIM-swap fraud before a password reset"
+    ],
+    "brandColor": "#871FFF"
+  }
+}

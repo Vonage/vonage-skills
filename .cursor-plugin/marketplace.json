@@ -1,0 +1,18 @@
+{
+  "name": "vonage",
+  "owner": {
+    "name": "Vonage",
+    "email": "devrel@vonage.com"
+  },
+  "plugins": [
+    {
+      "name": "vonage-developer-kit",
+      "source": "./",
+      "description": "Vonage Skills for building, debugging, and shipping on Vonage APIs",
+      "version": "0.1.0",
+      "author": {
+        "name": "Vonage"
+      }
+    }
+  ]
+}

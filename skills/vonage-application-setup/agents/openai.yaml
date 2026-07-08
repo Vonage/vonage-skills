@@ -1,0 +1,16 @@
+interface:
+  display_name: "Application Setup"
+  short_description: "Create and manage Vonage Applications: RSA keypairs, per-capability webhook configuration, and number linking — via API, CLI, or dashboard."
+  brand_color: "#871FFF"
+  default_prompt: "Create a Vonage application with voice and messages webhooks and link my number to it."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

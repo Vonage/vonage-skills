@@ -1,0 +1,16 @@
+interface:
+  display_name: "RCS Messaging"
+  short_description: "RCS Business Messaging via Vonage: rich cards, carousels, suggested actions, agent onboarding, revocation, and SMS failover."
+  brand_color: "#871FFF"
+  default_prompt: "Send an RCS rich card with suggested replies and SMS failover using Vonage."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

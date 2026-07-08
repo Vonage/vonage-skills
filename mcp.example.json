@@ -1,0 +1,25 @@
+{
+  "_comment": "Full Vonage MCP config example — both first-party servers. Copy to mcp.json (or your IDE's MCP config) and fill in credentials for the tooling server. The plain mcp.json in this repo wires only the credential-free Documentation server; add the tooling server below when you want the agent to provision resources (create applications, search/buy/link numbers) and run test sends directly. See mcp/README.md.",
+  "mcpServers": {
+    "vonage-documentation": {
+      "_comment": "Hosted, no credentials. Docs search, code generation, API reference, troubleshooting.",
+      "type": "http",
+      "url": "https://documentation-mcp.vonage.dev/mcp"
+    },
+    "vonage-api": {
+      "_comment": "Local (stdio) tooling server. Uses your credentials to call Vonage setup APIs. Provide only the env vars for the tools you'll use — API key/secret alone is enough for account tools like balance. VONAGE_PRIVATE_KEY64 is the application private key BASE64-encoded (not raw PEM).",
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@vonage/vonage-mcp-server-api-bindings"],
+      "env": {
+        "VONAGE_API_KEY": "<your API key>",
+        "VONAGE_API_SECRET": "<your API secret>",
+        "VONAGE_APPLICATION_ID": "<application ID>",
+        "VONAGE_PRIVATE_KEY64": "<base64-encoded private key>",
+        "VONAGE_VIRTUAL_NUMBER": "<your Vonage number>",
+        "VONAGE_WHATSAPP_NUMBER": "<your WhatsApp sender>",
+        "RCS_SENDER_ID": "<your RCS agent ID>"
+      }
+    }
+  }
+}

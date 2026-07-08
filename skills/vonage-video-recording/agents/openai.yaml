@@ -1,0 +1,16 @@
+interface:
+  display_name: "Video Recording & Media"
+  short_description: "Vonage Video archives, HLS/RTMP broadcasts, Live Captions, Experience Composer, Audio Connector for AI, and SIP interconnect — all routed-session features."
+  brand_color: "#871FFF"
+  default_prompt: "Record my Vonage Video session to S3 and stream the session audio to my transcription service."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

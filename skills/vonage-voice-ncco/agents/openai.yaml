@@ -1,0 +1,16 @@
+interface:
+  display_name: "NCCO Call Flows"
+  short_description: "The NCCO action reference for Vonage Voice: talk, stream, input (DTMF/speech), record, connect, conversation, notify — with webhook contracts and IVR patterns."
+  brand_color: "#871FFF"
+  default_prompt: "Build a Vonage IVR: greet the caller, offer a DTMF menu, and forward to an agent."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

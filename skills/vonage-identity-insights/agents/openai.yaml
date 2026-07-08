@@ -1,0 +1,16 @@
+interface:
+  display_name: "Identity Insights"
+  short_description: "Phone-number and subscriber intelligence: validation, carrier, SIM swap, subscriber match, roaming, reachability — one synchronous call. Replaces Number Insight."
+  brand_color: "#871FFF"
+  default_prompt: "Check whether this phone number is valid, mobile, and recently SIM-swapped before allowing a password reset."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

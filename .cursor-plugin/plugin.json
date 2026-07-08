@@ -1,0 +1,31 @@
+{
+  "name": "vonage-developer-kit",
+  "displayName": "Vonage Developer Kit",
+  "version": "0.1.0",
+  "description": "Vonage Skills provide procedural knowledge for AI coding agents — which Vonage APIs to use, in what order, and what to avoid. Covers Messages (SMS, WhatsApp, RCS), Voice, Video, Verify, Identity Insights, Numbers, and Reports.",
+  "author": {
+    "name": "Vonage",
+    "url": "https://www.vonage.com"
+  },
+  "homepage": "https://developer.vonage.com",
+  "repository": "https://github.com/Vonage/vonage-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "vonage",
+    "nexmo",
+    "sms",
+    "messages",
+    "whatsapp",
+    "rcs",
+    "voice",
+    "video",
+    "verify",
+    "otp",
+    "identity-insights",
+    "numbers",
+    "reports",
+    "ai-voice-agent",
+    "api"
+  ],
+  "skills": ["./skills/"]
+}

@@ -1,0 +1,16 @@
+interface:
+  display_name: "Verification Advisor"
+  short_description: "Pick the right Vonage verification stack: Verify v2, silent auth, Identity Insights (SIM swap, KYC), or combinations — before writing code."
+  brand_color: "#871FFF"
+  default_prompt: "How should I verify users at signup and protect password resets from SIM-swap fraud with Vonage?"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

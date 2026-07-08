@@ -1,0 +1,16 @@
+interface:
+  display_name: "Fraud Defender"
+  short_description: "Block SMS/Voice fraud on Vonage — prefix/destination Traffic Rules, volumetric alerts, AIT (SMS-pumping) and burst protection, custom alerts. Base tier self-service; AIT/burst/custom need an account manager."
+  brand_color: "#871FFF"
+  default_prompt: "Set up Vonage Fraud Defender to block outbound SMS to high-risk country prefixes and alert me on traffic spikes."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

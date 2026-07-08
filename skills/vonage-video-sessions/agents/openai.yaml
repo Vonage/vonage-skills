@@ -1,0 +1,16 @@
+interface:
+  display_name: "Video Sessions"
+  short_description: "Vonage Video API (unified, ex-OpenTok): create sessions, mint client-token JWTs, join from the browser, signaling, and moderation."
+  brand_color: "#871FFF"
+  default_prompt: "Create a Vonage Video session and generate tokens so two users can video chat in the browser."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

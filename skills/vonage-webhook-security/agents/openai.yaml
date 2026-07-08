@@ -1,0 +1,16 @@
+interface:
+  display_name: "Webhook Security"
+  short_description: "Validate Vonage's JWT-signed webhooks (signature secret + payload_hash), handle retries and timeouts per product, and harden endpoints — with ngrok for local dev."
+  brand_color: "#871FFF"
+  default_prompt: "How do I validate that a webhook really came from Vonage?"
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vonage-documentation"
+      description: "Vonage documentation search, code generation, and API reference lookup"
+      transport: "streamable_http"
+      url: "https://documentation-mcp.vonage.dev/mcp"

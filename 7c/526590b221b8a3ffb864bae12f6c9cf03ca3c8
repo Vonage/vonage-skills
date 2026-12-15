@@ -1,0 +1,162 @@
+.agents/plugins/marketplace.json
+  h_b0b759f4c5cf9e 1-20
+.claude-plugin/marketplace.json
+  h_b0b759f4c5cf9e 1-33
+.claude-plugin/plugin.json
+  h_b0b759f4c5cf9e 1-38
+.codex-plugin/plugin.json
+  h_b0b759f4c5cf9e 1-46
+.cursor-plugin/marketplace.json
+  h_b0b759f4c5cf9e 1-18
+.cursor-plugin/plugin.json
+  h_b0b759f4c5cf9e 1-31
+.github/workflows/validate.yml
+  h_b0b759f4c5cf9e 1-56
+.gitignore
+  h_b0b759f4c5cf9e 1
+LICENSE
+  h_b0b759f4c5cf9e 1-201
+README.md
+  h_b0b759f4c5cf9e 1-124
+mcp.example.json
+  h_b0b759f4c5cf9e 1-25
+mcp.json
+  h_b0b759f4c5cf9e 1-9
+mcp/README.md
+  h_b0b759f4c5cf9e 1-119
+plugin.json
+  h_b0b759f4c5cf9e 1-33
+skills/README.md
+  h_b0b759f4c5cf9e 1-55
+skills/vonage-account-setup/SKILL.md
+  h_b0b759f4c5cf9e 1-243
+skills/vonage-account-setup/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-application-setup/SKILL.md
+  h_b0b759f4c5cf9e 1-155
+skills/vonage-application-setup/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-audit/SKILL.md
+  h_b0b759f4c5cf9e 1-109
+skills/vonage-audit/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-auth/SKILL.md
+  h_b0b759f4c5cf9e 1-193
+skills/vonage-auth/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-cli-reference/SKILL.md
+  h_b0b759f4c5cf9e 1-137
+skills/vonage-cli-reference/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-error-handling/SKILL.md
+  h_b0b759f4c5cf9e 1-110
+skills/vonage-error-handling/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-fraud-defender/SKILL.md
+  h_b0b759f4c5cf9e 1-136
+skills/vonage-fraud-defender/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-identity-insights/SKILL.md
+  h_b0b759f4c5cf9e 1-180
+skills/vonage-identity-insights/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-legacy-migration/SKILL.md
+  h_b0b759f4c5cf9e 1-93
+skills/vonage-legacy-migration/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-messages-email/SKILL.md
+  h_b0b759f4c5cf9e 1-128
+skills/vonage-messages-email/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-messages-rcs/SKILL.md
+  h_b0b759f4c5cf9e 1-166
+skills/vonage-messages-rcs/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-messages-send/SKILL.md
+  h_b0b759f4c5cf9e 1-208
+skills/vonage-messages-send/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-messages-webhooks/SKILL.md
+  h_b0b759f4c5cf9e 1-199
+skills/vonage-messages-webhooks/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-messages-whatsapp/SKILL.md
+  h_b0b759f4c5cf9e 1-197
+skills/vonage-messages-whatsapp/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-messaging-channel-advisor/SKILL.md
+  h_b0b759f4c5cf9e 1-99
+skills/vonage-messaging-channel-advisor/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-numbers/SKILL.md
+  h_b0b759f4c5cf9e 1-172
+skills/vonage-numbers/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-opt-out-assist/SKILL.md
+  h_b0b759f4c5cf9e 1-94
+skills/vonage-opt-out-assist/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-platform-overview/SKILL.md
+  h_b0b759f4c5cf9e 1-73
+skills/vonage-platform-overview/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-reports/SKILL.md
+  h_b0b759f4c5cf9e 1-129
+skills/vonage-reports/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-sandbox-testing/SKILL.md
+  h_b0b759f4c5cf9e 1-118
+skills/vonage-sandbox-testing/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-sdks-and-tools/SKILL.md
+  h_b0b759f4c5cf9e 1-159
+skills/vonage-sdks-and-tools/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-sip/SKILL.md
+  h_b0b759f4c5cf9e 1-147
+skills/vonage-sip/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-verification-advisor/SKILL.md
+  h_b0b759f4c5cf9e 1-75
+skills/vonage-verification-advisor/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-verify-otp/SKILL.md
+  h_b0b759f4c5cf9e 1-182
+skills/vonage-verify-otp/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-video-recording/SKILL.md
+  h_b0b759f4c5cf9e 1-161
+skills/vonage-video-recording/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-video-sessions/SKILL.md
+  h_b0b759f4c5cf9e 1-173
+skills/vonage-video-sessions/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-voice-calls/SKILL.md
+  h_b0b759f4c5cf9e 1-186
+skills/vonage-voice-calls/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-voice-ncco/SKILL.md
+  h_b0b759f4c5cf9e 1-158
+skills/vonage-voice-ncco/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-voice-websockets/SKILL.md
+  h_b0b759f4c5cf9e 1-170
+skills/vonage-voice-websockets/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+skills/vonage-webhook-security/SKILL.md
+  h_b0b759f4c5cf9e 1-173
+skills/vonage-webhook-security/agents/openai.yaml
+  h_b0b759f4c5cf9e 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7c526590b221b8a3ffb864bae12f6c9cf03ca3c8",
+  "prompts": {},
+  "humans": {
+    "h_b0b759f4c5cf9e": {
+      "author": "Chris Tankersley <chris@ctankersley.com>"
+    }
+  }
+}
